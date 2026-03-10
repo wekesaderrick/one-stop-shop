@@ -1,0 +1,120 @@
+:root {
+    --primary: #000;
+    --accent: #2563eb;
+    --bg: #f8f9fa;
+    --white: #ffffff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+
+body { background: var(--bg); color: var(--primary); }
+
+/* Navigation */
+.navbar {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 20px 5%; background: var(--white); position: sticky; top: 0; z-index: 100;
+}
+.nav-links { display: flex; list-style: none; gap: 20px; }
+.nav-links a { text-decoration: none; color: var(--primary); font-weight: 500; }
+.cart-status { font-weight: bold; background: var(--primary); color: white; padding: 8px 15px; border-radius: 20px; }
+
+/* Hero Section */
+.hero { text-align: center; padding: 80px 5%; background: var(--white); }
+.hero h1 { font-size: 3.5rem; line-height: 1.1; }
+.hero span { color: var(--accent); }
+
+/* Grid Systems */
+.category-grid, .product-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px; padding: 40px 5%;
+}
+
+.cat-card {
+    height: 200px; background: #ddd; display: flex; align-items: center; 
+    justify-content: center; text-decoration: none; color: white;
+    border-radius: 15px; font-size: 1.5rem; transition: 0.3s;
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800');
+    background-size: cover;
+}
+.cat-card:hover { transform: scale(1.02); }
+
+/* Product Cards */
+.card { background: var(--white); padding: 20px; border-radius: 12px; text-align: center; }
+.card img { width: 100%; height: 250px; object-fit: cover; border-radius: 8px; }
+.card h3 { margin: 15px 0 5px; }
+.card p { color: #666; font-weight: bold; margin-bottom: 15px; }
+
+.buy-btn {
+    width: 100%; padding: 12px; background: var(--primary); color: white;
+    border: none; border-radius: 8px; cursor: pointer; transition: 0.2s;
+}
+.buy-btn:hover { background: var(--accent); }
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    
+    /* The "Attractive" Gradient & Glass Effect */
+    background: linear-gradient(135deg, rgba(30, 41, 59, 0.8), rgba(76, 29, 149, 0.8));
+    backdrop-filter: blur(15px); /* Frosted glass look */
+    -webkit-backdrop-filter: blur(15px);
+    
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 900;
+    background: linear-gradient(to right, #00d4ff, #9333ea);
+    -webkit-background-clip: text; /* Clips the background to the text */
+    -webkit-text-fill-color: transparent; /* Makes text transparent to show gradient */
+    letter-spacing: -1px;
+}
+
+.nav-links a {
+    color: rgba(255, 255, 255, 0.85) !important;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+/* Hover effect: Animated underline */
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: #00d4ff;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #fff !important;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.cart-status {
+    background: linear-gradient(45deg, #00d4ff, #2563eb);
+    color: white;
+    padding: 8px 18px;
+    border-radius: 50px;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.4);
+    transition: transform 0.2s;
+}
+
+.cart-status:hover {
+    transform: scale(1.05);
+}

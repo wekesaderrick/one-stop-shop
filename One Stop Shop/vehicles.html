@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoloStore | Elite Vehicles</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Vehicle-specific dark luxury theme */
+        body { 
+            background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), 
+                              url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1600'); 
+            color: white;
+        }
+
+        .section-label {
+            grid-column: 1 / -1;
+            padding: 30px 0 10px 0;
+            border-bottom: 2px solid #00d4ff;
+            margin-top: 40px;
+            font-size: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: #00d4ff;
+            font-weight: bold;
+        }
+
+        .glass-panel { 
+            background: rgba(255, 255, 255, 0.05) !important;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: white;
+        }
+
+        .card h3 { color: #fff; margin-top: 15px; }
+        .card p { color: #00d4ff; font-weight: bold; font-family: 'Courier New', Courier, monospace; }
+
+        .buy-btn {
+            background: linear-gradient(45deg, #2563eb, #7c3aed);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <h1 class="logo">SOLO.MOTORS</h1>
+        <ul class="nav-links">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="furnitures.html">FURNITURES</a></li>
+            <li><a href="electronics.html">ELECTRONICS</a></li>
+            <li><a href="clothes.html">CLOTHES</a></li>
+        </ul>
+        <div class="cart-status">Cart (<span id="cart-count">0</span>)</div>
+    </nav>
+
+    <header style="text-align:center; padding: 60px 5%;">
+        <h1 style="font-size: 3.5rem;">The Elite Showroom</h1>
+        <p style="opacity: 0.7;">Precision engineering. Unmatched performance.</p>
+    </header>
+
+    <div class="product-grid">
+        
+        <div class="section-label">Mercedes-Benz Collection (GLE & Luxury)</div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=500"><h3>Mercedes GLE 450</h3><p>$72,500</p><button class="buy-btn" data-name="GLE 450">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?w=500"><h3>GLE Coupe AMG</h3><p>$85,000</p><button class="buy-btn" data-name="GLE Coupe">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1553266724-5662d8502a68?w=500"><h3>Mercedes-Benz Mark EX</h3><p>$55,000</p><button class="buy-btn" data-name="Mark EX">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1616422285623-13ff0167c95c?w=500"><h3>GLE Night Edition</h3><p>$78,000</p><button class="buy-btn" data-name="GLE Night">Add to Cart</button></div>
+
+        <div class="section-label">Toyota Corolla Gallery</div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=500"><h3>Corolla Sedan 2024</h3><p>$24,000</p><button class="buy-btn" data-name="Corolla 2024">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1623860841270-2a548af55f41?w=500"><h3>Corolla Hatchback Sport</h3><p>$26,500</p><button class="buy-btn" data-name="Corolla Sport">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1593476196412-d44bbad01022?w=500"><h3>Corolla Hybrid Elite</h3><p>$28,000</p><button class="buy-btn" data-name="Corolla Hybrid">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=500"><h3>Corolla GR Edition</h3><p>$32,000</p><button class="buy-btn" data-name="Corolla GR">Add to Cart</button></div>
+
+        <div class="section-label">Mazda & Atenza Series</div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1532581133596-3c66d246c65e?w=500"><h3>Mazda 6 Atenza</h3><p>$31,000</p><button class="buy-btn" data-name="Atenza">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=500"><h3>Mazda Atenza Red Soul</h3><p>$33,500</p><button class="buy-btn" data-name="Atenza Soul">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1441148347097-ba7b4e6428c0?w=500"><h3>Mazda CX-5 Turbo</h3><p>$36,000</p><button class="buy-btn" data-name="Mazda CX-5">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=500"><h3>Mazda 3 Sport</h3><p>$25,000</p><button class="buy-btn" data-name="Mazda 3">Add to Cart</button></div>
+
+        <div class="section-label">Executive Sedans</div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500"><h3>Mark EX Sport Luxe</h3><p>$42,000</p><button class="buy-btn" data-name="Mark EX Sport">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=500"><h3>Executive Mark X Style</h3><p>$39,500</p><button class="buy-btn" data-name="Executive Sedan">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1525609004556-c46c7d6cf048?w=500"><h3>Premium GT Sedan</h3><p>$52,000</p><button class="buy-btn" data-name="GT Sedan">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=500"><h3>Black Edition Cruiser</h3><p>$48,000</p><button class="buy-btn" data-name="Black Edition">Add to Cart</button></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoloStore | Modern Living Furniture</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Furniture-specific soft background */
+        body { 
+            background-image: linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.85)), 
+                              url('https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=1600'); 
+        }
+
+        .section-label {
+            grid-column: 1 / -1;
+            padding: 20px 0 10px 0;
+            border-bottom: 2px solid var(--primary);
+            margin-top: 30px;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+    <h1 class="logo">SOLO.STORE</h1>
+    <ul class="nav-links">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="electronics.html">ELECTRONICS</a></li>
+        <li><a href="clothes.html">CLOTHES</a></li>
+        <li><a href="vehicles.html">VEHICLES</a></li>
+    </ul>
+    <div class="cart-status">
+        Cart (<span id="cart-count">0</span>)
+    </div>
+</nav>
+
+
+    <header style="text-align:center; padding: 60px 0;">
+        <h1 style="font-size: 2.8rem; font-family: serif;">Elevated Interiors</h1>
+        <p>Thoughtfully designed pieces for every corner of your home.</p>
+    </header>
+
+    <div class="product-grid">
+        <div class="section-label">Living Room</div>
+        
+        <div class="card glass-panel">
+            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=500" alt="Sofa">
+            <h3>Emerald Velvet Sofa</h3><p>$1,150</p>
+            <button class="buy-btn" data-name="Velvet Sofa">Add to Cart</button>
+        </div>
+        <div class="card glass-panel">
+            <img src="https://images.unsplash.com/photo-1567016432779-094069958ad5?w=500" alt="Armchair">
+            <h3>Nodic Armchair</h3><p>$320</p>
+            <button class="buy-btn" data-name="Nordic Chair">Add to Cart</button>
+        </div>
+        <div class="card glass-panel">
+            <img src="https://images.unsplash.com/photo-1533090161767-e6ffed986c88?w=500" alt="Coffee Table">
+            <h3>Marble Coffee Table</h3><p>$450</p>
+            <button class="buy-btn" data-name="Marble Table">Add to Cart</button>
+        </div>
+        <div class="card glass-panel">
+            <img src="https://images.unsplash.com/photo-1505691938895-1758d7eaa511?w=500" alt="Rug">
+            <h3>Geometric Wool Rug</h3><p>$210</p>
+            <button class="buy-btn" data-name="Wool Rug">Add to Cart</button>
+        </div>
+
+        <div class="section-label">Bedroom</div>
+
+        <div class="card glass-panel">
+            <img src="https://images.unsplash.com/photo-1505693413171-293669746a57?w=500" alt="Bed">
+            <h3>Oak Platform Bed</h3><p>$899</p>
+            <button class="buy-btn" data-name="Oak Bed">Add to Cart</button>
+        </div>
+        <div class="card glass-panel">
+            <img src="https://images.unsplash.com/photo-1544457070-4cd773b4d71e?w=500" alt="Nightstand">
+            <h3>Minimalist Nightstand</h3><p>$145</p>
+            <button class="buy-btn" data-name="Nightstand">Add to Cart</button>
+        </div>
+        <div class="card glass-panel">
+            <img src="https://images.unsplash.com/photo-1594026112284-02bb6f3352fe?w=500" alt="Dresser">
+            <h3>6-Drawer Chest</h3><p>$580</p>
+            <button class="buy-btn" data-name="Dresser">Add to Cart</button>
+        </div>
+        <div class="card glass-panel">
+            <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=500" alt="Lamps">
+            <h3>Ceramic Bedside Lamp</h3><p>$85</p>
+            <button class="buy-btn" data-name="Bedside Lamp">Add to Cart</button>
+        </div>
+
+        <div class="section-label">Workspace</div>
+
+        <div class="card glass-panel">
+            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=500" alt="Desk">
+            <h3>Natural Ash Desk</h3><p>$420</p>
+            <button class="buy-btn" data-name="Ash Desk">Add to Cart</button>
+        </div>
+        <div class="card glass-panel">
+            <img src="https://images.unsplash.com/photo-1580480055273-228ff5388ef8?w=500" alt="Office Chair">
+            <h3>Ergo-Mesh Chair</h3><p>$290</p>
+            <button class="buy-btn" data-name="Ergo Chair">Add to Cart</button>
+        </div>
+        <div class="card glass-panel">
+            <img src="https://images.unsplash.com/photo-1594620302200-9a762244a156?w=500" alt="Bookshelf">
+            <h3>Modular Bookshelf</h3><p>$340</p>
+            <button class="buy-btn" data-name="Bookshelf">Add to Cart</button>
+        </div>
+        <div class="card glass-panel">
+            <img src="

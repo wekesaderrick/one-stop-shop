@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoloStore | Modern Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        #bg-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+        }
+
+        .hero {
+            background: transparent;
+            color: white;
+            padding: 120px 5% 60px;
+            animation: fadeInDown 1.5s ease-out;
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .cat-card {
+            position: relative;
+            height: 300px;
+            border-radius: 24px;
+            overflow: hidden;
+            display: flex;
+            align-items: flex-end;
+            padding: 30px;
+            text-decoration: none;
+            color: white;
+            transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background-size: cover;
+            background-position: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .cat-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 20px 40px rgba(37, 99, 235, 0.4);
+            border: 1px solid rgba(37, 99, 235, 0.5);
+        }
+
+        .cat-card h2 {
+            font-size: 2rem;
+            z-index: 2;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+
+        .cat-card::after {
+            content: '';
+            position: absolute;
+            bottom: 0; left: 0; width: 100%; height: 60%;
+            background: linear-gradient(transparent, rgba(0,0,0,0.8));
+            z-index: 1;
+        }
+
+        .nav-links a { color: white !important; }
+        .logo { color: white !important; }
+    </style>
+</head>
+<body>
+
+    <canvas id="bg-canvas"></canvas>
+
+    <nav class="navbar glass-panel" style="background: rgba(0,0,0,0.2);">
+        <h1 class="logo">SOLO.STORE</h1>
+        <ul class="nav-links">
+            <li><a href="furnitures.html">FURNITURES</a></li>
+            <li><a href="electronics.html">ELECTRONICS</a></li>
+            <li><a href="clothes.html">CLOTHES</a></li>
+            <li><a href="vehicles.html">VEHICLES</a></li>
+        </ul>
+        <div class="cart-status">Cart (<span id="cart-count">0</span>)</div>
+    </nav>
+
+    <header class="hero">
+        <h1 style="font-size: 4rem;">Premium <span>Collections</span></h1>
+        <p style="font-size: 1.2rem; opacity: 0.8;">Explore our curated selection of high-end essentials.</p>
+    </header>
+
+    <section class="category-grid">
+        <a href="furniture.html" class="cat-card" style="background-image: url('https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=800');">
+            <h2>Furniture</h2>
+        </a>
+        <a href="electronics.html" class="cat-card" style="background-image: url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800');">
+            <h2>Electronics</h2>
+        </a>
+        <a href="clothes.html" class="cat-card" style="background-image: url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800');">
+            <h2>Apparel</h2>
+        </a>
+        <a href="vehicles.html" class="cat-card" style="background-image: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800');">
+            <h2>Vehicles</h2>
+        </a>
+    </section>
+
+    <script>
+        const canvas = document.getElementById('bg-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+
+        function init() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            for(let i = 0; i < 20; i++) {
+                particles.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    radius: Math.random() * 100 + 50,
+                    dx: (Math.random() - 0.5) * 1.5,
+                    dy: (Math.random() - 0.5) * 1.5,
+                    color: i % 2 === 0 ? 'rgba(37, 99, 235, 0.1)' : 'rgba(147, 51, 234, 0.1)'
+                });
+            }
+        }
+
+        function animate() {
+            requestAnimationFrame(animate);
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            
+            particles.forEach(p => {
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+                ctx.fillStyle = p.color;
+                ctx.fill();
+                
+                p.x += p.dx;
+                p.y += p.dy;
+
+                if(p.x < 0 || p.x > canvas.width) p.dx *= -1;
+                if(p.y < 0 || p.y > canvas.height) p.dy *= -1;
+            });
+        }
+
+        window.addEventListener('resize', () => {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        });
+
+        init();
+        animate();
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

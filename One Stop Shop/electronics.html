@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoloStore | Mega Electronics & Music</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { 
+            background-image: linear-gradient(rgba(10, 10, 15, 0.9), rgba(10, 10, 15, 0.9)), 
+                              url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1600'); 
+            color: #fff;
+        }
+        .section-label {
+            grid-column: 1 / -1;
+            padding: 30px 0 10px 0;
+            border-bottom: 2px solid #00d4ff;
+            margin-top: 40px;
+            font-size: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: #00d4ff;
+        }
+        .glass-panel { 
+            background: rgba(255, 255, 255, 0.07) !important;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .card p { color: #00d4ff; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+    <h1 class="logo">SOLO.STORE</h1>
+    <ul class="nav-links">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="furnitures.html">FURNITURES</a></li>
+        <li><a href="clothes.html">CLOTHES</a></li>
+        <li><a href="vehicles.html">VEHICLES</a></li>
+    </ul>
+    <div class="cart-status">
+        Cart (<span id="cart-count">0</span>)
+    </div>
+</nav>
+    <header style="text-align:center; padding: 50px 5%;">
+        <h1>The Tech & Music Pavilion</h1>
+        <p>From high-performance silicon to handcrafted mahogany.</p>
+    </header>
+
+    <div class="product-grid">
+        
+        <div class="section-label">Laptops & Computing</div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400"><h3>MacBook Pro 16</h3><p>$2,499</p><button class="buy-btn" data-name="MacBook Pro">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=400"><h3>Razer Blade 15</h3><p>$1,899</p><button class="buy-btn" data-name="Razer Blade">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=400"><h3>Dell XPS 13</h3><p>$1,200</p><button class="buy-btn" data-name="Dell XPS">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=400"><h3>ASUS ZenBook</h3><p>$1,100</p><button class="buy-btn" data-name="ZenBook">Add to Cart</button></div>
+
+        <div class="section-label">Television & Displays</div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=400"><h3>OLED 65" 4K TV</h3><p>$1,599</p><button class="buy-btn" data-name="OLED TV">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1509281373149-e957c6296406?w=400"><h3>Crystal UHD 55"</h3><p>$799</p><button class="buy-btn" data-name="UHD TV">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1558888401-3cc1de77652d?w=400"><h3>8K Infinity Screen</h3><p>$3,200</p><button class="buy-btn" data-name="8K TV">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1461151304267-38535e770d79?w=400"><h3>The Frame TV</h3><p>$1,300</p><button class="buy-btn" data-name="Frame TV">Add to Cart</button></div>
+
+        <div class="section-label">Home Audio & Woofers</div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1545454675-3531b543be5d?w=400"><h3>Bass-Thump Woofer</h3><p>$450</p><button class="buy-btn" data-name="Thump Woofer">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1589003077984-894e133dabab?w=400"><h3>DeepSub 12"</h3><p>$599</p><button class="buy-btn" data-name="DeepSub">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1558389186-438424b00a32?w=400"><h3>Sonic Boom Box</h3><p>$350</p><button class="buy-btn" data-name="Boom Box">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-123456789?w=400"><h3>Surround Sub Pro</h3><p>$899</p><button class="buy-btn" data-name="Surround Sub">Add to Cart</button></div>
+
+        <div class="section-label">Pianos</div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?w=400"><h3>Grand Concert Piano</h3><p>$15,000</p><button class="buy-btn" data-name="Grand Piano">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1552422535-c45813c61732?w=400"><h3>Digital Stage Piano</h3><p>$1,200</p><button class="buy-btn" data-name="Digital Piano">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1628103130539-804132338b36?w=400"><h3>Upright Mahogany</h3><p>$4,500</p><button class="buy-btn" data-name="Upright Piano">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1594133480838-898083849926?w=400"><h3>Baby Grand</h3><p>$8,000</p><button class="buy-btn" data-name="Baby Grand">Add to Cart</button></div>
+
+        <div class="section-label">Violins</div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1460036521480-ff49c08c2781?w=400"><h3>Classic Spruce Violin</h3><p>$850</p><button class="buy-btn" data-name="Spruce Violin">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1612225232901-99ad49e81775?w=400"><h3>Electric Viper Violin</h3><p>$1,100</p><button class="buy-btn" data-name="Electric Violin">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1573871666457-7c7329118cf9?w=400"><h3>Antiqued Maple</h3><p>$1,400</p><button class="buy-btn" data-name="Maple Violin">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1603533866301-3e4b78583492?w=400"><h3>Beginner's Virtuoso</h3><p>$300</p><button class="buy-btn" data-name="Beginner Violin">Add to Cart</button></div>
+
+        <div class="section-label">Trumpets</div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1511192336575-5a79af67a629?w=400"><h3>Gold Lacquer Trumpet</h3><p>$650</p><button class="buy-btn" data-name="Gold Trumpet">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1573871669415-09945396654a?w=400"><h3>Silver Jazz Trumpet</h3><p>$980</p><button class="buy-btn" data-name="Silver Trumpet">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1632128744026-62886f4a8e25?w=400"><h3>Pocket Trumpet</h3><p>$400</p><button class="buy-btn" data-name="Pocket Trumpet">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1571327073757-51d0bd943160?w=400"><h3>Professional Bb</h3><p>$1,200</p><button class="buy-btn" data-name="Bb Trumpet">Add to Cart</button></div>
+
+        <div class="section-label">Guitars</div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400"><h3>Stratocaster Sunburst</h3><p>$1,200</p><button class="buy-btn" data-name="Electric Guitar">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1550291652-6ea9114a47b1?w=400"><h3>Acoustic Dreadnought</h3><p>$550</p><button class="buy-btn" data-name="Acoustic Guitar">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1525201548942-d8b8bb097fb0?w=400"><h3>Hollow Body Jazz</h3><p>$1,800</p><button class="buy-btn" data-name="Jazz Guitar">Add to Cart</button></div>
+        <div class="card glass-panel"><img src="https://images.unsplash.com/photo-1510915367364-835529310bc2?w=400"><h3>Classic Spanish Guitar</h3><p>$750</p><button class="buy-btn" data-name="Spanish Guitar">Add to Cart</button></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
